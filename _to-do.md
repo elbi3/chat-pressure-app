@@ -1,0 +1,5 @@
+- [ ] add `.gitignore` file with python-typical gitignore contents
+- [ ] data definition step: create .csv file to include all training data
+- [ ] data definition step: define class labels
+- [ ] data definition step: correctly match phrases with labels 
+- [ ] data definition step: compile enough data samples for classification to be possible
