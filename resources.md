@@ -13,4 +13,5 @@
 [Tf-Idf + Logistic regression](https://www.kaggle.com/code/kashnitsky/logistic-regression-tf-idf-baseline)
 
 ## other resources
+[scikit learn](https://m.youtube.com/watch?v=juEOOQntrd0&list=PLM-1QqX7UksRycJ-AtFRHilcTl34FdA9j&index=15&pp=iAQB)
 [handling CSV formatting](https://www.rfc-editor.org/rfc/rfc4180.html)
